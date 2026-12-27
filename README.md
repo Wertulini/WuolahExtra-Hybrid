@@ -1,4 +1,4 @@
-# WuolahExtra (Smart Hybrid)
+# WuolahExtra-Hybrid
 
 ![Release](https://img.shields.io/github/v/release/Wertulini/WuolahExtra-Hybrid?style=flat-square) ![License](https://img.shields.io/github/license/Wertulini/WuolahExtra-Hybrid?style=flat-square) ![Violentmonkey](https://img.shields.io/badge/Violentmonkey-compatible-orange?style=flat-square)
 
