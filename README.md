@@ -1,5 +1,7 @@
 # WuolahExtra (Smart Hybrid)
 
+![Release](https://img.shields.io/github/v/release/Wertulini/WuolahExtra-Hybrid?style=flat-square) ![License](https://img.shields.io/github/license/Wertulini/WuolahExtra-Hybrid?style=flat-square) ![Violentmonkey](https://img.shields.io/badge/Violentmonkey-compatible-orange?style=flat-square)
+
 Fork modificado de [WuolahExtra](https://codeberg.org/ferreiro/WuolahExtra) (originalmente en [GitHub](https://github.com/pablouser1/WuolahExtra), creado por **Pablo Ferreiro**) que añade:
 
 - **Intercepción directa de `POST /v2/download`**: funciona con el flujo de URLs firmadas de Wuolah (además de mantener respaldo para descargas vía `Blob`).
@@ -17,7 +19,7 @@ Fork modificado de [WuolahExtra](https://codeberg.org/ferreiro/WuolahExtra) (ori
 1. Instala **[Violentmonkey](https://violentmonkey.github.io/)**.
    - *En Chrome/Brave/Edge:* abre `chrome://extensions`, entra en los detalles de **Violentmonkey** y activa **Permitir scripts de usuario** (o el **Modo desarrollador**).
 2. *(Si tenías el `WuolahExtra` original)*: desactívalo o elimínalo.
-3. **[Haz clic aquí para instalar WuolahExtra (Smart Hybrid)](https://raw.githubusercontent.com/Wertulini/WuolahExtra-Hybrid/main/WuolahExtra-SmartHybrid.user.js)**
+3. **[Haz clic aquí para instalar WuolahExtra (Smart Hybrid)](https://github.com/Wertulini/WuolahExtra-Hybrid/releases/latest/download/WuolahExtra-SmartHybrid.user.js)**
 4. Entra en `https://wuolah.com` y recarga (`F5`).
 5. Abre **Violentmonkey -> WuolahExtra (Smart Hybrid) -> Config** y comprueba que **Método de limpieza de PDF** esté en **`hybrid`**.
 

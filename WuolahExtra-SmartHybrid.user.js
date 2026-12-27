@@ -3,10 +3,10 @@
 // @description UserScript mejorado para Wuolah: intercepta /v2/download y Blob, GulagCleaner WASM (normal + naive) + auditoría y fallback inteligente
 // @namespace   Violentmonkey Scripts
 // @match       https://wuolah.com/*
-// @version     1.5.16-hybrid.2
+// @version     1.0.0
 // @homepage    https://github.com/Wertulini/WuolahExtra-Hybrid
-// @downloadURL https://raw.githubusercontent.com/Wertulini/WuolahExtra-Hybrid/main/WuolahExtra-SmartHybrid.user.js
-// @updateURL   https://raw.githubusercontent.com/Wertulini/WuolahExtra-Hybrid/main/WuolahExtra-SmartHybrid.user.js
+// @downloadURL https://github.com/Wertulini/WuolahExtra-Hybrid/releases/latest/download/WuolahExtra-SmartHybrid.user.js
+// @updateURL   https://github.com/Wertulini/WuolahExtra-Hybrid/releases/latest/download/WuolahExtra-SmartHybrid.user.js
 // @author      Pablo Ferreiro (modificado: Smart Hybrid)
 // @license     MIT
 // @require     https://openuserjs.org/src/libs/sizzle/GM_config.js
